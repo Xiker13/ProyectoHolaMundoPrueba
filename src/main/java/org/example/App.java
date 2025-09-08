@@ -16,13 +16,14 @@ public class App extends Application {
         var javaVersion = SystemInfo.javaVersion();
         var javafxVersion = SystemInfo.javafxVersion();
 
-        var label = new Label("Hola Mundo, JavaFX " + javafxVersion + ", running on Java " + javaVersion + ".");
+        var label = new Label("Hola Mundos, JavaFX " + javafxVersion + ", running on Java " + javaVersion + ".");
         var scene = new Scene(new StackPane(label), 640, 480);
         stage.setScene(scene);
         stage.show();
     }
 
-    public static void main(String[] args) {
+    public static void main(String[]
+                                    args) {
         launch();
     }
 
