@@ -1,4 +1,4 @@
-package org.example;
+package holamundoprueba;
 
 import javafx.application.Application;
 import javafx.scene.Scene;
@@ -13,8 +13,8 @@ public class App extends Application {
 
     @Override
     public void start(Stage stage) {
-        var javaVersion = SystemInfo.javaVersion();
-        var javafxVersion = SystemInfo.javafxVersion();
+        var javaVersion = System.getProperty("java.version");
+        var javafxVersion = System.getProperty("javafx.version");
 
         var label = new Label("Hola Mundos, JavaFX " + javafxVersion + ", running on Java " + javaVersion + ".");
         var scene = new Scene(new StackPane(label), 640, 480);
@@ -22,9 +22,7 @@ public class App extends Application {
         stage.show();
     }
 
-    public static void main(String[]
-                                    args) {
+    public static void main(String[] args) {
         launch();
     }
-
 }

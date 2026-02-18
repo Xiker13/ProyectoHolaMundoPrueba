@@ -1,4 +1,5 @@
-module org.example {
+module holamundoprueba {
     requires javafx.controls;
-    exports org.example;
+
+    exports holamundoprueba;
 }
